@@ -4,7 +4,7 @@ An un-essay for an African American history course. It looks at three songs from
 
 > How did African Americans use songs to display their humanity and hopes for freedom within a society that denied them equal rights?
 
-**Live site:** https://tristantenggh2.github.io/songs-of-freedom/
+**Live site:** https://tristantenggh2.github.io/afr-FinalProj/
 
 ## The songs
 1. **Go Down, Moses** (slavery and the first contraband camps, 1861)
