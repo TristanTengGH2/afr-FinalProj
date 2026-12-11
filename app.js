@@ -53,6 +53,7 @@ const songsRoot = $("#songpanels");
 
 function fmt(s) { if (!isFinite(s)) return "0:00"; const m = Math.floor(s / 60); return m + ":" + String(Math.floor(s % 60)).padStart(2, "0"); }
 
+let VOL = 0.8, volN = 0;
 function player(audio) {
   const w = el("div", "player");
   const a = new Audio(); a.preload = "none"; a.src = audio.src;
@@ -61,6 +62,13 @@ function player(audio) {
   meta.append(el("div", "title", audio.label));
   const range = el("input"); range.type = "range"; range.min = 0; range.max = 1000; range.value = 0; range.setAttribute("aria-label", "Seek");
   meta.append(range);
+  const vol = el("div", "vol");
+  const vr = el("input"); vr.type = "range"; vr.min = 0; vr.max = 100; vr.value = Math.round(VOL * 100); vr.id = "vol" + (++volN);
+  vr.setAttribute("aria-label", "Volume");
+  const vl = el("label", null, "Volume"); vl.htmlFor = vr.id;
+  vol.append(vl, vr); meta.append(vol);
+  a.volume = VOL;
+  vr.addEventListener("input", () => { VOL = vr.value / 100; $$("audio").forEach(x => (x.volume = VOL)); $$(".vol input").forEach(x => (x.value = vr.value)); });
   const time = el("div", "time", "0:00");
   w.append(play, meta, time);
   play.onclick = () => { if (a.paused) { $$("audio").forEach(x => x.pause()); a.play(); } else a.pause(); };

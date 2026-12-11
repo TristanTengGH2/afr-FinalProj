@@ -173,6 +173,8 @@ p { margin: 0 0 1.1em; }
 .player .meta { min-width: 0; }
 .player .title { font: 600 .9rem var(--font-ui); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .player input[type=range] { width: 100%; accent-color: var(--accent); margin: 6px 0 0; }
+.player .vol { display: flex; align-items: center; gap: 10px; margin-top: 8px; font: .8rem var(--font-ui); color: var(--muted); }
+.player .vol input[type=range] { margin: 0; max-width: 160px; }
 .player .time { font: .8rem var(--font-ui); color: var(--muted); font-variant-numeric: tabular-nums; }
 .listen-h { font: 600 .74rem/1 var(--font-ui); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
 
