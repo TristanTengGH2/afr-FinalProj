@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Many Thousand Go: Songs of Freedom</title>
+<meta name="description" content="An interactive look at three songs sung by enslaved and newly freed African Americans during the Civil War, and what they tell us about freedom, humanity, and unequal treatment.">
+<meta name="theme-color" content="#0f131b">
+<meta property="og:title" content="Many Thousand Go: Songs of Freedom">
+<meta property="og:description" content="Hover over the lyrics of three Civil War-era songs to see what they meant to the people who sang them.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_%28cropped%29.jpg/1280px-The_Storming_of_Ft_Wagner-lithograph_by_Kurz_and_Allison_1890_%28cropped%29.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f131b'/%3E%3Cpath d='M20 44V20l24 24V20' fill='none' stroke='%23e0ac4a' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tabs.css">
+<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#question">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<nav class="sitenav" aria-label="Main">
+  <div class="sitenav-inner">
+    <a class="brand" href="#top">Many Thousand Go</a>
+    <div class="navlinks" id="navlinks">
+      <a href="#question">Question</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#moses">1 · Go Down, Moses</a>
+      <a href="#thousand">2 · Many Thousand Go</a>
+      <a href="#free">3 · We’ll Soon Be Free</a>
+      <a href="#thesis">Big idea</a>
+      <a href="#sources">Sources</a>
+    </div>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch between dark and light mode" title="Switch light/dark">◐</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ghosts" id="ghosts" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="eyebrow">An Un-Essay · African American History</p>
+    <h1>Many <em>Thousand</em> Go</h1>
+    <p class="subtitle">Three songs from slavery and the Civil War. Each one shows what freedom meant to the people singing it, and how the meaning of the lyrics changes once you know what was happening around them.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#question">Start reading</a>
+      <a class="btn ghost" href="#moses">Jump to the songs</a>
+    </div>
+  </div>
+  <div class="scrollcue" aria-hidden="true">Scroll</div>
+</header>
+
+<main>
+
+<section id="question" class="wrap">
+  <div class="intro-grid">
+    <div class="reveal">
+      <p class="eyebrow">The central question</p>
+      <p class="question">How did African Americans use songs to show their humanity and hope for freedom in a society that denied them equal rights?</p>
+    </div>
+    <div class="reveal">
+      <p>Almost everything written about the enslaved was not a first person account. It was either the owners, the people who governed them, or the so-called “helpers.” The narrative was controlled by people who had no regard for the written, thus they can hide what was going on. Songs are some of the only true history we have.</p>
+      <p>I picked three songs that follow the time period in order: slavery, escape to Union lines, and the army. What interests me most is the contradiction in the last one, fighting for freedom while still facing discrimination, like segregated units and unequal pay.</p>
+      <p>These songs are more than a description of what people went through. They <strong>make a claim</strong>: we are people, we count, and we will be free.</p>
+      <div class="how">
+        <p class="how-h">How to use the songs</p>
+        <p>Pick a song in the tabs below. Hover over any lyric line, or tap it, and my note about that line appears next to it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section id="timeline" class="wrap">
+  <div class="tl-head reveal">
+    <div>
+      <p class="eyebrow">Context</p>
+      <h2>Where the songs fit in history</h2>
+    </div>
+    <div class="tl-ctrl">
+      <button class="iconbtn" id="tlPrev" type="button" aria-label="Scroll timeline left">←</button>
+      <button class="iconbtn" id="tlNext" type="button" aria-label="Scroll timeline right">→</button>
+    </div>
+  </div>
+  <ol class="tl-track" id="timeline-list" tabindex="0" aria-label="Timeline, scroll sideways"></ol>
+</section>
+
+<section id="songs" class="wrap tabs-wrap">
+  <div class="reveal">
+    <p class="eyebrow">The songs</p>
+    <h2>Three songs, three moments</h2>
+    <p class="cap">Click a tab to switch songs.</p>
+  </div>
+  <div id="tabbar" class="tabbar" role="tablist" aria-label="Choose a song"></div>
+  <div id="songpanels"></div>
+</section>
+
+<section id="thesis" class="wrap">
+  <div class="narrow-block reveal">
+    <p class="eyebrow">The big idea</p>
+    <h2>What the three songs say together</h2>
+    <p class="pull">These songs are a claim to be treated as people, made by people the law refused to count. The Army’s unequal pay shows the country wasn’t ready to honor that claim.</p>
+  </div>
+
+  <div class="thesis-grid" id="claims"></div>
+
+  <div class="table-scroll reveal" tabindex="0" role="region" aria-label="Comparison of the three songs, scrolls sideways on small screens">
+    <table class="compare">
+      <thead><tr><th>Song</th><th>Who is “we”?</th><th>What does freedom look like?</th><th>What gets in the way?</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Go Down, Moses</strong></td><td>“My people,” a whole nation of enslaved people</td><td>Leaving Egypt. A demand made to the people in power.</td><td>A ruler who has to be told, and may not listen</td></tr>
+        <tr><td><strong>Many Thousand Go</strong></td><td>A crowd of “many thousand”</td><td>No more rations, whips, or orders</td><td>The danger of being overheard singing it</td></tr>
+        <tr><td><strong>We’ll Soon Be Free</strong></td><td>Soldiers who “fight for liberty”</td><td>Heaven, the Union, and a fair paycheck all at once</td><td>A government that paid Black soldiers less</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="limits reveal">
+    <h3 style="font-size:var(--step-1);margin-bottom:.5em">What I can’t be sure of</h3>
+    <ul>
+      <li><strong>White listeners wrote most of these words down.</strong> Rev. Lockwood did in 1861 and Colonel Higginson in 1870, so their spelling and choices shape what I can read today.</li>
+      <li><strong>No recordings from the 1860s exist.</strong> The audio here was recorded in 1909 and 1924. It shows how the tradition lived on, not how it sounded back then.</li>
+      <li><strong>Some “contraband songs” were written by Northern whites</strong> who borrowed the voice of the enslaved for political reasons (National Park Service).</li>
+      <li><strong>Historians disagree about secret meanings.</strong> Nobody can prove what a singer meant by a line, so when I guess, I say “may” or “could.”</li>
+    </ul>
+  </div>
+</section>
+
+<hr class="rule">
+
+<section id="sources" class="wrap">
+  <div class="reveal">
+    <p class="eyebrow">Evidence</p>
+    <h2>Sources</h2>
+    <p>Every claim above is tied to one of these sources. For a full citation and a short note on how each was used, download the sources document.</p>
+    <p><a class="btn" href="Cited-Sources.docx" download>Download sources (.docx)</a></p>
+  </div>
+  <ol class="sources" id="sources-list"></ol>
+  <h3 style="font-size:var(--step-1);margin-top:2em">Image credits</h3>
+  <ul class="cap" id="credits-list"></ul>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>Many Thousand Go</strong> · Un-Essay final project · African American History</p>
+  <p>Built with plain HTML, CSS and JavaScript. Public-domain images and audio via the Library of Congress and Wikimedia Commons.</p>
+  <p><a href="#top">Back to top ↑</a></p>
+</footer>
+
+<script src="songs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
